@@ -1,1 +1,1 @@
-Welcome to the PANDA-Walker wiki!
+<h1>Welcome to the PANDA-Walker wiki!</h1>
